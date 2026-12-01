@@ -1,48 +1,61 @@
+# BRANCH COPY: this file on branch claude/project-thread-a856hv is the feed clock,
+# not the price fetch. main keeps the real daily-prices workflow. Never merge this
+# branch into main. Dispatching daily-prices with ref=claude/project-thread-a856hv
+# runs this clock; it dispatches daily-prices on main at 8:08 AM, 3:08 PM and
+# 4:23 PM ET on weekdays, then starts its own next hop.
+# Optional: give the "feed-clock" environment a 30 minute wait timer
+# (Settings > Environments > feed-clock) and hops wait there for free instead of
+# sleeping on a runner.
 name: daily-prices
+run-name: feed clock hop
 on:
-  schedule:
-    - cron: "5 11 * * 1-5"   # 7:05 AM ET (EDT) / 6:05 AM ET (EST)
-    - cron: "30 21 * * 1-5"  # 5:30 PM ET (EDT) / 4:30 PM ET (EST), after the close in both seasons
-    - cron: "35 13 * * 1-5"  # v2: second morning run (8:35 AM EST), in case the first one is late
-    - cron: "40 19 * * 1-5"  # v2: market-hours run (2:40 PM EST) for live option quotes before the 3:27 check
-    - cron: "30 23 * * 1-5"  # v2: late rerun so the day's final bars are in
   workflow_dispatch:
+    inputs:
+      queued_at:
+        description: "epoch seconds when this hop was started"
+        required: false
+        default: "0"
+      last_target:
+        description: "epoch seconds of the last target fired"
+        required: false
+        default: "0"
 permissions:
-  contents: write
+  actions: write
+  contents: read
 concurrency:
-  group: repo-writes
+  group: feed-clock
   cancel-in-progress: false
 jobs:
-  fetch:
+  wait:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    environment: feed-clock
+    steps:
+      - run: echo "hop started $(date -u)"
+  tick:
+    needs: wait
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    outputs:
+      last_target: ${{ steps.clock.outputs.last_target }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: pip install -r requirements.txt
-      - run: python fetch_prices.py
-      - name: AI scan (fundamentals refresh on the morning run, reused after the close)
-        run: python fetch_ai.py
-        continue-on-error: true
-        timeout-minutes: 15
-      - name: Option chains (v2, quotes only overwrite when Yahoo shows a live bid)
-        run: python fetch_chains.py
-        continue-on-error: true
-        timeout-minutes: 10
-      - name: History (Friday after-close run and manual runs)
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '30 21 * * 1-5'
+      - id: clock
+        env:
+          QUEUED_AT: ${{ inputs.queued_at }}
+          LAST_TARGET: ${{ inputs.last_target }}
+          REPO: ${{ github.repository }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 clock/clock.py
+  next:
+    needs: [wait, tick]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          LAST: ${{ needs.tick.outputs.last_target || inputs.last_target || '0' }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%u)" = "5" ]; then
-            python fetch_history.py --years 5
-          fi
-      - name: Commit snapshot
-        run: |
-          git config user.name "helio-desk-bot"
-          git config user.email "helio-desk-bot@users.noreply.github.com"
-          git add data/prices.json data/ai_scan.json data/chains.json history/ 2>/dev/null || git add data/prices.json
-          git diff --cached --quiet && exit 0
-          git commit -m "prices $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase origin "$GITHUB_REF_NAME"
-          git push origin "HEAD:$GITHUB_REF_NAME"
+          gh workflow run daily-prices.yml -R "$REPO" --ref "$GITHUB_REF_NAME" \
+            -f queued_at="$(date +%s)" -f last_target="$LAST"
+          echo "next hop started"
