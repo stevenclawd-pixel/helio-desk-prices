@@ -3,6 +3,7 @@
 # branch into main. Dispatching daily-prices with ref=claude/project-thread-a856hv
 # runs this clock; it dispatches daily-prices on main at 8:08 AM, 3:08 PM and
 # 4:23 PM ET on weekdays, then starts its own next hop.
+# To stop the clock: cancel the running "feed clock hop" run.
 # Optional: give the "feed-clock" environment a 30 minute wait timer
 # (Settings > Environments > feed-clock) and hops wait there for free instead of
 # sleeping on a runner.
@@ -48,7 +49,7 @@ jobs:
         run: python3 clock/clock.py
   next:
     needs: [wait, tick]
-    if: always()
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     steps:
       - env:
