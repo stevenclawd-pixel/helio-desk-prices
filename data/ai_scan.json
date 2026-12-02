@@ -1,5 +1,5 @@
 {
-"generated_utc": "2026-12-02T15:47:27Z",
+"generated_utc": "2026-12-02T16:56:10Z",
 "source": "Yahoo Finance via yfinance: daily bars (auto-adjusted), statements, analyst estimates",
 "fundamentals_refreshed": 0,
 "partial_bar_dropped": true,
@@ -109,7 +109,7 @@
 "sma200": 683.3921,
 "sma200_slope20": 4.7097,
 "hi52": 762.86,
-"lo52": 554.4123,
+"lo52": 554.4124,
 "vol50": 47424364.0,
 "ret21": -0.0297,
 "ret63": -0.0522,
@@ -12660,7 +12660,7 @@
 "sma150": 144.3369,
 "sma200": 140.1864,
 "sma200_slope20": 1.9691,
-"hi52": 186.6573,
+"hi52": 186.6574,
 "lo52": 75.3011,
 "vol50": 3067988.0,
 "ret21": 0.0052,
@@ -12673,7 +12673,7 @@
 "red_day": false,
 "volume": 3351200.0,
 "vol_vs_50d": 1.0923,
-"pct_from_hi52": -16.8583,
+"pct_from_hi52": -16.8584,
 "trend_template": true,
 "bars": [
 {
@@ -20002,7 +20002,7 @@
 "sma200": 1020.9399,
 "sma200_slope20": 20.401,
 "hi52": 1113.077,
-"lo52": 706.2555,
+"lo52": 706.2556,
 "vol50": 649176.0,
 "ret21": 0.0013,
 "ret63": -0.0123,
