@@ -1,8 +1,8 @@
 {
-"generated_utc": "2026-12-04T13:09:31Z",
+"generated_utc": "2026-12-04T15:15:59Z",
 "source": "Yahoo Finance via yfinance: daily bars (auto-adjusted), statements, analyst estimates",
-"fundamentals_refreshed": 84,
-"partial_bar_dropped": false,
+"fundamentals_refreshed": 0,
+"partial_bar_dropped": true,
 "bench": {
 "SPY": {
 "Close": 739.18,
@@ -4945,7 +4945,7 @@
 "sma200": 707.0004,
 "sma200_slope20": 11.324,
 "hi52": 1143.2677,
-"lo52": 249.0619,
+"lo52": 249.062,
 "vol50": 5243834.0,
 "ret21": -0.0407,
 "ret63": -0.271,
@@ -9969,11 +9969,11 @@
 "sma10": 1329.946,
 "sma20": 1390.6915,
 "sma50": 1571.5946,
-"sma150": 1660.4634,
+"sma150": 1660.4635,
 "sma200": 1594.269,
 "sma200_slope20": -1.2941,
-"hi52": 1994.7453,
-"lo52": 1003.8568,
+"hi52": 1994.7452,
+"lo52": 1003.8569,
 "vol50": 1673920.0,
 "ret21": -0.1185,
 "ret63": -0.1678,
@@ -12674,7 +12674,7 @@
 "sma150": 144.5645,
 "sma200": 140.5043,
 "sma200_slope20": 1.967,
-"hi52": 186.6574,
+"hi52": 186.6573,
 "lo52": 78.7606,
 "vol50": 3119060.0,
 "ret21": 0.118,
@@ -12687,7 +12687,7 @@
 "red_day": false,
 "volume": 4283400.0,
 "vol_vs_50d": 1.3733,
-"pct_from_hi52": -8.5062,
+"pct_from_hi52": -8.5061,
 "trend_template": true,
 "bars": [
 {
@@ -15377,7 +15377,7 @@
 "sma200": 949.7661,
 "sma200_slope20": 2.9692,
 "hi52": 1195.2407,
-"lo52": 573.9799,
+"lo52": 573.98,
 "vol50": 3429124.0,
 "ret21": -0.0837,
 "ret63": -0.1061,
@@ -19770,7 +19770,7 @@
 }
 ],
 "layer": "power",
-"history_days": 503,
+"history_days": 502,
 "since_listing": null,
 "last_report": "2026-10-29",
 "fund": {
