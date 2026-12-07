@@ -1,8 +1,8 @@
 {
-"generated_utc": "2026-12-07T13:09:45Z",
+"generated_utc": "2026-12-07T20:08:34Z",
 "source": "Yahoo Finance via yfinance: daily bars (auto-adjusted), statements, analyst estimates",
-"fundamentals_refreshed": 84,
-"partial_bar_dropped": false,
+"fundamentals_refreshed": 0,
+"partial_bar_dropped": true,
 "bench": {
 "SPY": {
 "Close": 728.08,
@@ -107,9 +107,9 @@
 "sma50": 698.297,
 "sma150": 708.7677,
 "sma200": 684.3342,
-"sma200_slope20": 4.727,
+"sma200_slope20": 4.7271,
 "hi52": 762.86,
-"lo52": 554.4124,
+"lo52": 554.4123,
 "vol50": 47989688.0,
 "ret21": -0.0543,
 "ret63": -0.0888,
@@ -450,7 +450,7 @@
 }
 ],
 "layer": "compute",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-17",
 "fund": {
@@ -836,7 +836,7 @@
 }
 ],
 "layer": "compute",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-03",
 "fund": {
@@ -1222,7 +1222,7 @@
 }
 ],
 "layer": "compute",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-09-02",
 "fund": {
@@ -1608,7 +1608,7 @@
 }
 ],
 "layer": "compute",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-12-01",
 "fund": {
@@ -2001,7 +2001,7 @@
 }
 ],
 "layer": "compute",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-04",
 "fund": {
@@ -2387,7 +2387,7 @@
 }
 ],
 "layer": "compute",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-29",
 "fund": {
@@ -2773,7 +2773,7 @@
 }
 ],
 "layer": "compute",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-04",
 "fund": {
@@ -3159,7 +3159,7 @@
 }
 ],
 "layer": "compute",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-03",
 "fund": {
@@ -3545,7 +3545,7 @@
 }
 ],
 "layer": "compute",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-12-01",
 "fund": {
@@ -4320,7 +4320,7 @@
 }
 ],
 "layer": "memory",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-09-30",
 "fund": {
@@ -4558,7 +4558,7 @@
 "sma150": 458.5809,
 "sma200": 423.1075,
 "sma200_slope20": 2.6731,
-"hi52": 799.1889,
+"hi52": 799.189,
 "lo52": 152.7668,
 "vol50": 8582742.0,
 "ret21": -0.0248,
@@ -4706,7 +4706,7 @@
 }
 ],
 "layer": "memory",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-22",
 "fund": {
@@ -5092,7 +5092,7 @@
 }
 ],
 "layer": "memory",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-27",
 "fund": {
@@ -5874,7 +5874,7 @@
 }
 ],
 "layer": "network",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-03",
 "fund": {
@@ -6260,7 +6260,7 @@
 }
 ],
 "layer": "network",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-12",
 "fund": {
@@ -6646,7 +6646,7 @@
 }
 ],
 "layer": "network",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-09-03",
 "fund": {
@@ -7032,7 +7032,7 @@
 }
 ],
 "layer": "network",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-04",
 "fund": {
@@ -7418,7 +7418,7 @@
 }
 ],
 "layer": "network",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-02",
 "fund": {
@@ -7804,7 +7804,7 @@
 }
 ],
 "layer": "network",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-02",
 "fund": {
@@ -8190,7 +8190,7 @@
 }
 ],
 "layer": "network",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-05",
 "fund": {
@@ -8576,7 +8576,7 @@
 }
 ],
 "layer": "network",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-26",
 "fund": {
@@ -8962,7 +8962,7 @@
 }
 ],
 "layer": "network",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-28",
 "fund": {
@@ -9348,7 +9348,7 @@
 }
 ],
 "layer": "network",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-23",
 "fund": {
@@ -9734,7 +9734,7 @@
 }
 ],
 "layer": "foundry",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-15",
 "fund": {
@@ -9972,7 +9972,7 @@
 "sma150": 1659.7971,
 "sma200": 1593.626,
 "sma200_slope20": -1.9613,
-"hi52": 1994.7453,
+"hi52": 1994.7452,
 "lo52": 1003.8569,
 "vol50": 1688390.0,
 "ret21": -0.1156,
@@ -10120,7 +10120,7 @@
 }
 ],
 "layer": "foundry",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-14",
 "fund": {
@@ -10506,7 +10506,7 @@
 }
 ],
 "layer": "foundry",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-12",
 "fund": {
@@ -10892,7 +10892,7 @@
 }
 ],
 "layer": "foundry",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-21",
 "fund": {
@@ -11278,7 +11278,7 @@
 }
 ],
 "layer": "foundry",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-28",
 "fund": {
@@ -11664,7 +11664,7 @@
 }
 ],
 "layer": "foundry",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-27",
 "fund": {
@@ -12050,7 +12050,7 @@
 }
 ],
 "layer": "foundry",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-09",
 "fund": {
@@ -12436,7 +12436,7 @@
 }
 ],
 "layer": "foundry",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-26",
 "fund": {
@@ -12822,7 +12822,7 @@
 }
 ],
 "layer": "foundry",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-29",
 "fund": {
@@ -13208,7 +13208,7 @@
 }
 ],
 "layer": "eda",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-08-26",
 "fund": {
@@ -13594,7 +13594,7 @@
 }
 ],
 "layer": "eda",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-26",
 "fund": {
@@ -13980,7 +13980,7 @@
 }
 ],
 "layer": "servers",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-03",
 "fund": {
@@ -14366,7 +14366,7 @@
 }
 ],
 "layer": "servers",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-24",
 "fund": {
@@ -14752,7 +14752,7 @@
 }
 ],
 "layer": "power",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-28",
 "fund": {
@@ -15138,7 +15138,7 @@
 }
 ],
 "layer": "power",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-03",
 "fund": {
@@ -15524,7 +15524,7 @@
 }
 ],
 "layer": "power",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-28",
 "fund": {
@@ -15910,7 +15910,7 @@
 }
 ],
 "layer": "power",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-29",
 "fund": {
@@ -16296,7 +16296,7 @@
 }
 ],
 "layer": "power",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-09",
 "fund": {
@@ -16682,7 +16682,7 @@
 }
 ],
 "layer": "power",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-09",
 "fund": {
@@ -17068,7 +17068,7 @@
 }
 ],
 "layer": "power",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-03",
 "fund": {
@@ -17454,7 +17454,7 @@
 }
 ],
 "layer": "power",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-06",
 "fund": {
@@ -17840,7 +17840,7 @@
 }
 ],
 "layer": "power",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-05",
 "fund": {
@@ -18226,7 +18226,7 @@
 }
 ],
 "layer": "power",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-22",
 "fund": {
@@ -18612,7 +18612,7 @@
 }
 ],
 "layer": "power",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-03",
 "fund": {
@@ -18998,7 +18998,7 @@
 }
 ],
 "layer": "power",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-30",
 "fund": {
@@ -19384,7 +19384,7 @@
 }
 ],
 "layer": "power",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-30",
 "fund": {
@@ -19770,7 +19770,7 @@
 }
 ],
 "layer": "power",
-"history_days": 503,
+"history_days": 500,
 "since_listing": null,
 "last_report": "2026-10-29",
 "fund": {
@@ -20009,7 +20009,7 @@
 "sma200": 1022.4547,
 "sma200_slope20": 18.3329,
 "hi52": 1113.077,
-"lo52": 706.2555,
+"lo52": 706.2556,
 "vol50": 659442.0,
 "ret21": -0.0327,
 "ret63": -0.0158,
@@ -20156,7 +20156,7 @@
 }
 ],
 "layer": "datacenter",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-28",
 "fund": {
@@ -20542,7 +20542,7 @@
 }
 ],
 "layer": "datacenter",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-29",
 "fund": {
@@ -21346,7 +21346,7 @@
 }
 ],
 "layer": "datacenter",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-12",
 "fund": {
@@ -21754,7 +21754,7 @@
 }
 ],
 "layer": "datacenter",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-08-27",
 "fund": {
@@ -22140,7 +22140,7 @@
 }
 ],
 "layer": "datacenter",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-02",
 "fund": {
@@ -22526,7 +22526,7 @@
 }
 ],
 "layer": "datacenter",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-07",
 "fund": {
@@ -22912,7 +22912,7 @@
 }
 ],
 "layer": "datacenter",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-06",
 "fund": {
@@ -23298,7 +23298,7 @@
 }
 ],
 "layer": "datacenter",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-05",
 "fund": {
@@ -23684,7 +23684,7 @@
 }
 ],
 "layer": "datacenter",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-04",
 "fund": {
@@ -24070,7 +24070,7 @@
 }
 ],
 "layer": "hyperscaler",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-28",
 "fund": {
@@ -24478,7 +24478,7 @@
 }
 ],
 "layer": "hyperscaler",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-28",
 "fund": {
@@ -24886,7 +24886,7 @@
 }
 ],
 "layer": "hyperscaler",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-29",
 "fund": {
@@ -25294,7 +25294,7 @@
 }
 ],
 "layer": "hyperscaler",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-21",
 "fund": {
@@ -25702,7 +25702,7 @@
 }
 ],
 "layer": "hyperscaler",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-09-10",
 "fund": {
@@ -26110,7 +26110,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-02",
 "fund": {
@@ -26496,7 +26496,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-28",
 "fund": {
@@ -26882,7 +26882,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-12-02",
 "fund": {
@@ -27261,7 +27261,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-12-02",
 "fund": {
@@ -27640,7 +27640,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-04",
 "fund": {
@@ -28026,7 +28026,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-12-01",
 "fund": {
@@ -28412,7 +28412,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-12-01",
 "fund": {
@@ -28798,7 +28798,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-18",
 "fund": {
@@ -29184,7 +29184,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-05",
 "fund": {
@@ -29570,7 +29570,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-12-02",
 "fund": {
@@ -29956,7 +29956,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-04",
 "fund": {
@@ -30342,7 +30342,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-02",
 "fund": {
@@ -30728,7 +30728,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-12-03",
 "fund": {
@@ -31114,7 +31114,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-09-02",
 "fund": {
@@ -31507,7 +31507,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-05",
 "fund": {
@@ -31893,7 +31893,7 @@
 }
 ],
 "layer": "software",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-29",
 "fund": {
@@ -32279,7 +32279,7 @@
 }
 ],
 "layer": "physical",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-10-21",
 "fund": {
@@ -32665,7 +32665,7 @@
 }
 ],
 "layer": "physical",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": "2026-11-23",
 "fund": {
@@ -33051,7 +33051,7 @@
 }
 ],
 "layer": "bench",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": null
 },
@@ -33211,7 +33211,7 @@
 }
 ],
 "layer": "bench",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": null
 },
@@ -33371,7 +33371,7 @@
 }
 ],
 "layer": "bench",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": null
 },
@@ -33531,7 +33531,7 @@
 }
 ],
 "layer": "bench",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": null
 },
@@ -33691,7 +33691,7 @@
 }
 ],
 "layer": "bench",
-"history_days": 501,
+"history_days": 499,
 "since_listing": null,
 "last_report": null
 }
