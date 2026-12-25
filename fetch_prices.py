@@ -45,7 +45,10 @@ def snapshot(sym, df, bench):
         "pct_from_hi52": clean((last["Close"] / last["hi52"] - 1) * 100) if last.get("hi52") else None,
         "trend_template": bool(trend_template(last)),
         "bars": [{"date": i.strftime("%Y-%m-%d"), "o": clean(r.Open), "h": clean(r.High),
-                  "l": clean(r.Low), "c": clean(r.Close)} for i, r in d.tail(10).iterrows()],
+                  "l": clean(r.Low), "c": clean(r.Close),
+                  "v50x": clean(r.Volume / r.vol50) if r.get("vol50") else None,
+                  "a200": bool(r.Close > r.sma200) if r.get("sma200") == r.get("sma200") else None}
+                 for i, r in d.tail(10).iterrows()],
     })
     return out
 
